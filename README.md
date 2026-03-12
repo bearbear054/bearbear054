@@ -1,6 +1,7 @@
 ## Hi there 👋
 - 🌱 I’m  learning in CJCU
 - 😄 I like dog ૮₍ ˃̵ᴗ˂̵₎ა
+- 🤠 email :114b00595@mailst.cucj.edu.tw
 
 <!--
 **bearbear054/bearbear054** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
